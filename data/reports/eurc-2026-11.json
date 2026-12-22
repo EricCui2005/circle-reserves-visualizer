@@ -1,0 +1,36 @@
+{
+  "kind": "eurc",
+  "year": 2026,
+  "month": 11,
+  "format": "deloitte",
+  "reportDates": [
+    "2026-11-13",
+    "2026-11-30"
+  ],
+  "series": [
+    {
+      "date": "2026-11-13",
+      "circulation": 466041111,
+      "reserveTotal": 468791724,
+      "composition": {
+        "treasuries": 0,
+        "repos": 0,
+        "cashInFund": 0,
+        "cashAtBanks": 468829306,
+        "totalReserveFund": null,
+        "totalOther": null,
+        "totalReserveAssets": null
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "circulation": 454304368,
+      "reserveTotal": 457054982,
+      "composition": null
+    }
+  ],
+  "warnings": [],
+  "sourcePdf": "public/pdfs/eurc/2026-11.pdf",
+  "localPdf": "/pdfs/eurc/2026-11.pdf",
+  "sourceUrl": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/EURC%20Attestations/2026%20EURC_Examination%20Report%20November%2026.pdf"
+}
